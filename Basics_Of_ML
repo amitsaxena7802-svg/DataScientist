@@ -1,0 +1,45 @@
+Machine Learning (ML) is a field of Artificial Intelligence (AI) that focuses on creating systems that can learn and improve automatically from experience without being explicitly programmed.
+Instead of following hard-coded rules, an ML model finds patterns in data and uses them to make predictions or decisions.
+
+Main Types of Machine Learning
+1. Supervised Learning
+Idea: The model learns from labeled data (data with input–output pairs).
+
+Goal: Predict an output based on new inputs.
+
+Examples:
+
+Regression → Predict continuous values (e.g., house price prediction).
+
+Classification → Predict categories (e.g., spam or not spam).
+
+Example Flow:
+Data → Train on known answers → Predict unknown answers.
+
+2. Unsupervised Learning
+Idea: The model learns from unlabeled data (only inputs, no outputs).
+
+Goal: Find hidden patterns or groupings in the data.
+
+Examples:
+
+Clustering → Group similar items (e.g., customer segmentation).
+
+Dimensionality Reduction → Reduce features while preserving meaning (e.g., PCA).
+
+Example Flow:
+Data → Algorithm finds patterns → Insights or group labels.
+
+3. Reinforcement Learning (RL)
+Idea: The model (agent) learns by interacting with an environment and receiving feedback (rewards or penalties).
+
+Goal: Learn a strategy (policy) to maximize rewards over time.
+
+Examples:
+
+Game-playing AI (e.g., AlphaGo).
+
+Self-driving cars learning to navigate.
+
+Example Flow:
+Agent → Takes action → Environment responds → Reward → Agent adjusts strategy.
